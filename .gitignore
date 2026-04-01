@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+.env
+.env.local
+
+# Flask / uploads (keep folder via .gitkeep)
+static/uploads/*
+!static/uploads/.gitkeep
+
+# Model artefacts (keep class mapping if you version it)
+model/crop_model.keras
+model/crop_model_*.keras
+model/logs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
